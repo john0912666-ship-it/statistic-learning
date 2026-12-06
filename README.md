@@ -6,3 +6,4 @@ This line is from master.
 This is a feature branch test.
 This line is from conflict-test
 
+This line is from cloned repository.
