@@ -1,0 +1,14 @@
+#Python
+__pycache__/
+*.py[cod]
+.venv/
+
+#R
+.Rhistory
+.RData
+
+#Environment variables and secrets
+.env
+
+#Locla data
+data/
