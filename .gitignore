@@ -12,3 +12,7 @@ __pycache__/
 
 #Locla data
 data/
+
+test.py
+
+secret.txt
